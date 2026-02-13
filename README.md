@@ -5,7 +5,7 @@
 
 - 🌱 I’m currently learning **React and Pygame**
 
-- 👨‍💻 All of my projects are available at [https://davidolaniyan.pages.dev/](https://davidolaniyan.pages.dev/)
+- 👨‍💻 All of my projects are available at [https://davidolaniyan.com/](https://davidolaniyan.com/)
 
 - 📫 How to reach me **davideniola108@gmail.com**
 
