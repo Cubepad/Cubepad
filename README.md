@@ -30,7 +30,7 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Cubepad/buckets"><img src="images/buckets.webp" alt="Screenshot of the Buckets app" width="100%"></a>
+      <a href="https://github.com/Cubepad/buckets"><img src="images/buckets.webp" alt="Screenshots of the Buckets app" width="100%"></a>
       <h3><a href="https://github.com/Cubepad/buckets">Buckets</a></h3>
       <p>A basketball scoreboard with live scoring, a game clock and a history of saved games. Rewritten from React Native to native Android.</p>
       <p><sub>Android · Kotlin · Jetpack Compose · Room</sub></p>
