@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm David Olaniyan</h1>
 
 <p align="center">
-  I build native Android apps and websites, and tinker with hardware on the side.<br>
+  I build native Android and Windows apps and websites, and tinker with hardware on the side.<br>
   Based in Canada.
 </p>
 
@@ -15,6 +15,14 @@
 
 <table>
   <tr>
+    <td colspan="2" valign="top">
+      <a href="https://github.com/Cubepad/pivot"><img src="images/pivot.webp" alt="Screenshots of the Pivot app" width="100%"></a>
+      <h3><a href="https://github.com/Cubepad/pivot">Pivot</a></h3>
+      <p>A fast Windows app for exploring NBA stats, with live scores, player comparisons and every season back to 1946. <a href="https://github.com/Cubepad/pivot/releases/latest">Download it</a>.</p>
+      <p><sub>Windows · C# · .NET · WinUI 3 · SQLite</sub></p>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Cubepad/Hammock"><img src="images/hammock.webp" alt="Screenshots of the Hammock app" width="100%"></a>
       <h3><a href="https://github.com/Cubepad/Hammock">Hammock</a></h3>
@@ -22,8 +30,8 @@
       <p><sub>Android · Kotlin · Jetpack Compose · Room</sub></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Cubepad/neatly-android"><img src="images/neatly.webp" alt="Screenshots of the Neatly app" width="100%"></a>
-      <h3><a href="https://github.com/Cubepad/neatly-android">Neatly</a></h3>
+      <a href="https://github.com/Cubepad/neatly"><img src="images/neatly.webp" alt="Screenshots of the Neatly app" width="100%"></a>
+      <h3><a href="https://github.com/Cubepad/neatly">Neatly</a></h3>
       <p>A private notes app that keeps encrypted notes, checklists, photos and reminders in one place on your phone.</p>
       <p><sub>Android · Kotlin · Jetpack Compose · SQLCipher</sub></p>
     </td>
@@ -48,8 +56,8 @@
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=kotlin%2Candroidstudio%2Cts%2Cjs%2Creact%2Chtml%2Ccss%2Cpython%2Ccpp%2Carduino%2Cnodejs%2Cgit%2Cfigma%2Cai&perline=7&theme=light">
-    <img src="https://skillicons.dev/icons?i=kotlin%2Candroidstudio%2Cts%2Cjs%2Creact%2Chtml%2Ccss%2Cpython%2Ccpp%2Carduino%2Cnodejs%2Cgit%2Cfigma%2Cai&perline=7&theme=dark" alt="Kotlin, Android Studio, TypeScript, JavaScript, React, HTML, CSS, Python, C++, Arduino, Node.js, Git, Figma, Illustrator">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=kotlin%2Candroidstudio%2Ccs%2Cdotnet%2Cts%2Cjs%2Creact%2Chtml%2Ccss%2Cpython%2Ccpp%2Carduino%2Cnodejs%2Cgit%2Cfigma%2Cai&perline=8&theme=light">
+    <img src="https://skillicons.dev/icons?i=kotlin%2Candroidstudio%2Ccs%2Cdotnet%2Cts%2Cjs%2Creact%2Chtml%2Ccss%2Cpython%2Ccpp%2Carduino%2Cnodejs%2Cgit%2Cfigma%2Cai&perline=8&theme=dark" alt="Kotlin, Android Studio, C#, .NET, TypeScript, JavaScript, React, HTML, CSS, Python, C++, Arduino, Node.js, Git, Figma, Illustrator">
   </picture>
 </p>
 
